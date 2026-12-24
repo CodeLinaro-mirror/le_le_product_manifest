@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <refs>
+    <image bins_path="." name="VIDEO.LE.5.1.r2" project="techpack/video/manifest" server="git://git-android.quicinc.com" src_path="." tag="AU_LINUX_EMBEDDED_VIDEO.LE.5.1.R2_TARGET_ALL.00.000.061" targets="video"/>
+    <image bins_path="src/kernel-6.6" name="KERNEL.PLATFORM.4.0.r8" project="kernelplatform/manifest" server="git://git-android.quicinc.com" src_path="src/kernel-6.6" tag="AU_LINUX_KERNEL.PLATFORM.4.0.R8.00.00.00.152.044" targets="kera_le,sun_le"/>
+    <image bins_path="." name="LE.FRAMEWORK.3.0.r2" project="le/framework/manifest" server="git://git-android.quicinc.com" src_path="." tag="AU_LINUX_EMBEDDED_LE.FRAMEWORK.3.0.R2_TARGET_ALL.01.002.088" targets="alp"/>
+  </refs>
+  <remote name="clo" fetch="https://git.codelinaro.org" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/LE.PRODUCT.11.0.r1"/>
+  <project name="clo/le/aosphal-adaptation" path="src/aosphal-adaptation" revision="ab7b8a00f118eb70098db9225c6161db219b6982" upstream="refs/heads/aosphal-le-adaptation.lnx.5.0.r2-rel"/>
+  <project name="clo/le/display/libgbm" path="src/display/vendor/qcom/opensource/display/libgbm" revision="07fc3209ae1b968d3a32854ec53190b665ea25e2" upstream="refs/heads/display-le.lnx.5.10.r2-rel"/>
+  <project name="clo/ype/external/github.com/meta-clang" path="poky/meta-clang" revision="f915bbfc71f7b58c38607b8407718bd8b5cefa44" upstream="refs/heads/clo/movingly/scarthgap"/>
+  <project name="clo/ype/external/yoctoproject.org/meta-virtualization" path="poky/meta-virtualization" revision="6f3c1d8f90947408a6587be222fec575a1ca5195" upstream="refs/heads/clo/yocto/scarthgap"/>
+  <project name="clo/le/fs/external/mtd-utils" path="src/filesystems/mtd-utils" revision="4d32bde3e99ad9a2de2a1333235cabba179ceaa3" upstream="refs/heads/core-technologies.lnx.15.1.r15-rel"/>
+  <project name="clo/le/mdm/reboot-daemon" path="src/mdm-ss-mgr/reboot-daemon" revision="4895d8d8ff53cd7eff4a3025461a5c6fe3162752" upstream="refs/heads/mdm-ss-mgr.lnx.2.0.r26-rel"/>
+  <project name="clo/le/meta-qti-agm" path="poky/meta-qti-agm" revision="a1fecb1f3c5aaee4c16873a61e2882b7b7f9d3bb" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/meta-qti-aosphal-adaptation" path="poky/meta-qti-aosphal-adaptation" revision="f8c0a5020e2d9922aa6acf49739cee72e8660e17" upstream="refs/heads/aosphal-le-adaptation.lnx.5.0.r2-rel"/>
+  <project name="clo/le/meta-qti-arpal" path="poky/meta-qti-arpal" revision="629e70ad3aa9bb64da32ef3dd25f84d102d902d8" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/meta-qti-audio" path="poky/meta-qti-audio" revision="17d4e4900a5b999edda237fa516ad2f67113f296" upstream="refs/heads/audio-ahal-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/meta-qti-bt" path="poky/meta-qti-bt" revision="71320c90303f27ae95570d0d292b1b472bf56766" upstream="refs/heads/bt.lnx.le.4.1.r2-rel"/>
+  <project name="clo/le/meta-qti-camera" path="poky/meta-qti-camera" revision="5cad71dff196725a8e787dc284adede857956fe0" upstream="refs/heads/camera.lnx.iot.meta.5.0.r2-rel"/>
+  <project name="clo/le/meta-qti-core" path="poky/meta-qti-core" revision="b2c2283b038a64ca7ac113808390e93f6973efec" upstream="refs/heads/core-technologies.lnx.15.1.r15-rel"/>
+  <project name="clo/le/meta-qti-data" path="poky/meta-qti-data" revision="539e2448ff46de7345eaca4496d0fffc969da4f4" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/le/meta-qti-display" path="poky/meta-qti-display" revision="da5c473571e08df0a8d8a4fa77fc59b5c202b9a2" upstream="refs/heads/display-le.lnx.5.10.r2-rel"/>
+  <project name="clo/qsdk/meta-qti-drone" path="poky/meta-qti-drone" revision="a3b53e25a0fad5102f91b3161f686cc400d790f7" upstream="refs/heads/qdrone-service.lnx.1.0.r2-rel"/>
+  <project name="clo/le/meta-qti-eva" path="poky/meta-qti-eva" revision="8e5013cb519ab49cd069c61ec9fd99d8e8731ae6" upstream="refs/heads/eva-kernel_i.lnx.3.1.r3-rel"/>
+  <project name="clo/le/meta-qti-gfx-kernel" path="poky/meta-qti-gfx-kernel" revision="0a2a25ae31958ee5066f6420cb1226f97b8dbdb3" upstream="refs/heads/gfx-kernel.lnx.15.0.r5-rel"/>
+  <project name="clo/le/meta-qti-gst" path="poky/meta-qti-gst" revision="6fd431b4929c3a20a1c3095a60effc30a9254fe1" upstream="refs/heads/im-sdk.lnx.1.0.0.r7-rel"/>
+  <project name="clo/le/meta-qti-location" path="poky/meta-qti-location" revision="d82a7a991f64febb544c34d68f8d731420b413f4" upstream="refs/heads/location.lnx.11.0.r7-rel"/>
+  <project name="clo/le/meta-qti-ml" path="poky/meta-qti-ml" revision="014b6fcc8977e106c28f03d62156ee7bf3aee9e5" upstream="refs/heads/iot-ml.lnx.3.0.r14-rel"/>
+  <project name="clo/le/meta-qti-mmframeworks" path="poky/meta-qti-mmframeworks" revision="980ec747288bfde75bb734c1f168edf5e21bd2d2" upstream="refs/heads/synx-kernel-iot.lnx.1.0.r4-rel"/>
+  <project name="clo/le/meta-qti-nfc" path="poky/meta-qti-nfc" revision="7affe9307a0604c419a85847677fdfc4f60ee546" upstream="refs/heads/nfc-le.lnx.15.0.r1-rel"/>
+  <project name="clo/le/meta-qti-qcawifi" path="poky/meta-qti-qcawifi" revision="3d41bb1359e25e53504a0755b77d05931e57f322" upstream="refs/heads/qcawifi-service.lnx.5.0.r1-rel"/>
+  <project name="clo/le/meta-qti-qmmf" path="poky/meta-qti-qmmf" revision="0e45f4f78e1a3eb39a65b01bda5dbcd04f4563c3" upstream="refs/heads/meta-qti-qmmf-recipes.lnx.2.1.r10-rel"/>
+  <project name="clo/le/meta-qti-security" path="poky/meta-qti-security" revision="5574992018bc68a20a5b12a0d6cd1b7bc69bd0e9" upstream="refs/heads/sec-userspace.lnx.14.15.r18-rel"/>
+  <project name="clo/le/meta-qti-ss-mgr" path="poky/meta-qti-ss-mgr" revision="ed52723758a2bb9060c63ef23cc0363db1853488" upstream="refs/heads/mdm-ss-mgr.lnx.2.0.r26-rel"/>
+  <project name="clo/le/meta-qti-touch" path="poky/meta-qti-touch" revision="0311c00a0596a890c93e48bc371b681b97be6ecc" upstream="refs/heads/touch-kernel.lnx.11.0.r21-rel"/>
+  <project name="clo/le/meta-qti-wlan" path="poky/meta-qti-wlan" revision="b95c15f02111808bffb914ead7a921bb4913accd" upstream="refs/heads/wlan-service-mdm.lnx.2.1.r1-rel"/>
+  <project name="clo/qsdk/oss/lklm/qca-nss-phy" path="src/data-eth/drivers/qca-nss-phy" revision="d7aedf2244282f61d6cf997fa315eb918fc401dc" upstream="refs/heads/datasdx-kernel.lnx.2.0.r2-rel"/>
+  <project name="clo/qsdk/oss/wifi/qca-cnss" path="src/qcawifi/qca-cnss" revision="bb1398dc45b7bfa4b4a0eff63b42ac4adc4a5f05" upstream="refs/heads/qcawifi-platform.lnx.5.0.r1-rel"/>
+  <project name="clo/le/platform/external/compat-wireless" path="src/external/compat-wireless" revision="0143c07f3b1594a9259b7a0fe041deb5f4db8099" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/la/platform/external/wpa_supplicant_8" path="src/external/wpa_supplicant_8" revision="4deba4cfe9147e2cb95446b7df6b8e99b8a34499" upstream="refs/heads/wlan-ks-service.lnx.6.0.r11-rel"/>
+  <project name="clo/la/platform/frameworks/ml" path="src/external/frameworks/ml" revision="a457c5ee39ef87274b363d14a402d1e202dd401f" upstream="refs/heads/iot-ml.lnx.3.0.r14-rel"/>
+  <project name="clo/le/platform/hardware/qcom/audio-ar" path="src/vendor/qcom/opensource/audio-hal/primary-hal" revision="e5d5e6b558bd269ac625aaab8656cefa93b00632" upstream="refs/heads/audio-ahal-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/platform/hardware/qcom/bt" path="src/bluetooth/libbt-vendor" revision="5aa71a867d97ba0fed0012dd3563be8645106bb9" upstream="refs/heads/bt.lnx.le.4.1.r2-rel"/>
+  <project name="clo/la/platform/hardware/qcom/display" path="src/display/hardware/qcom/display" revision="854104ae87eac2e24ea065c0bfe4a711feaaee70" upstream="refs/heads/display.lnx.11.10.r2-rel">
+    <linkfile src="config/display-techpack.mk" dest="vendor/qcom/defs/product-defs/vendor/display-techpack.mk"/>
+    <linkfile src="config/display-product.mk" dest="vendor/qcom/defs/product-defs/vendor/display-product.mk"/>
+    <linkfile src="config/display-board.mk" dest="vendor/qcom/defs/board-defs/vendor/display-board.mk"/>
+  </project>
+  <project name="clo/la/platform/hardware/qcom/gps" path="src/hardware/qcom/gps" revision="28296187eefb036cead24bd3eb439c303555537a" upstream="refs/heads/location.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/hardware/qcom/thermal" path="disregard/vendor/qcom/opensource/thermal-hal" revision="031d133c65c6d8d3d9937bea83e80fff16b2cba7" upstream="refs/heads/ppat-corepower.lnx.15.0.r15-rel"/>
+  <project name="clo/la/platform/hardware/qcom/wlan" path="src/hardware/qcom/wlan" revision="f9ac1486d23d4a3229d85b8fab45a745c619683d" upstream="refs/heads/wlan-aosp.lnx.15.0.r12-rel"/>
+  <project name="clo/le/platform/init_mss" path="src/mdm-ss-mgr/init_mss" revision="e1db20af1ebf5d99429161e3ad213d75acfb696c" upstream="refs/heads/mdm-ss-mgr.lnx.2.0.r26-rel"/>
+  <project name="clo/le/platform/qcom-opensource/bt" path="src/bluetooth/btapp" revision="d0fd54f2146622ffa8eb026b4473f9b4a0c6c15a" upstream="refs/heads/bt.lnx.le.4.1.r2-rel"/>
+  <project name="clo/la/platform/vendor/nxp/opensource/driver" path="src/vendor/nxp/opensource/driver" revision="f12c9b74948ddfa58ee9f544c0644c087732395e" upstream="refs/heads/nfc-driver-le.lnx.15.0.r1-rel"/>
+  <project name="clo/la/platform/vendor/opensource/camera-devicetree" path="src/vendor/qcom/opensource/camera-devicetree" revision="a0a1b414e715ef222f70c128be9cebe263ac3056" upstream="refs/heads/camera-kernel-iot.lnx.8.0.r2-rel"/>
+  <project name="clo/la/platform/vendor/opensource/camera-kernel" path="src/vendor/qcom/opensource/camera-kernel" revision="69747336dd96d30411f101c0a1c2d4d0e5572da7" upstream="refs/heads/camera-kernel-iot.lnx.8.0.r2-rel"/>
+  <project name="clo/la/platform/vendor/opensource/data-eth" path="src/data-eth" revision="e9e304f265764791e0fcf03e62ed89c74d382610" upstream="refs/heads/datasdx-kernel.lnx.2.0.r2-rel"/>
+  <project name="clo/la/platform/vendor/opensource/dataipa" path="src/dataipa" revision="6cccb4e3e1a75921fa47f9b5fd26d0fa08948a67" upstream="refs/heads/datasdx-kernel.lnx.2.0.r2-rel"/>
+  <project name="clo/la/platform/vendor/opensource/display-core" path="src/display/vendor/qcom/opensource/display-core" revision="62458f1b14cc14832551051301774beda1902acd" upstream="refs/heads/display.lnx.11.10.r2-rel"/>
+  <project name="clo/la/platform/vendor/opensource/display-devicetree" path="src/display/vendor/qcom/opensource/display-devicetree" revision="6c676bf5836938ce348053cb5901ee6ee3be1056" upstream="refs/heads/display-kernel.lnx.11.10.r2-rel"/>
+  <project name="clo/la/platform/vendor/opensource/display-drivers" path="src/display/vendor/qcom/opensource/display-drivers" revision="bf83c1155fb326c2733e6a6c6918d1333e49f50b" upstream="refs/heads/display-kernel.lnx.11.10.r2-rel">
+    <linkfile src="display_driver_product.mk" dest="vendor/qcom/defs/product-defs/vendor/display_driver_product.mk"/>
+    <linkfile src="display_driver_board.mk" dest="vendor/qcom/defs/board-defs/vendor/display_driver_board.mk"/>
+  </project>
+  <project name="clo/la/platform/vendor/opensource/display-intf" path="src/display/vendor/qcom/opensource/display-intf" revision="4ed13cbd424efd7a094b918c3dc5799cf71b1ef0" upstream="refs/heads/display-intf.lnx.1.0.r18-rel"/>
+  <project name="clo/la/platform/vendor/opensource/eva-devicetree" path="src/vendor/qcom/opensource/eva-devicetree" revision="d1084b00c9c6900c91f43a0b12943344b34f7976" upstream="refs/heads/eva-kernel_i.lnx.3.1.r3-rel"/>
+  <project name="clo/la/platform/vendor/opensource/eva-kernel" path="src/vendor/qcom/opensource/eva-kernel" revision="aa72db29922bf3609423ade4f01d0a24f8e3697b" upstream="refs/heads/eva-kernel_i.lnx.3.1.r3-rel">
+    <linkfile src="eva_kernel_product.mk" dest="vendor/qcom/defs/product-defs/vendor/eva_kernel_product.mk"/>
+    <linkfile src="eva_kernel_board.mk" dest="vendor/qcom/defs/board-defs/vendor/eva_kernel_board.mk"/>
+  </project>
+  <project name="clo/la/platform/vendor/opensource/mm-devicetree" path="src/display/vendor/qcom/opensource/mm-devicetree" revision="f3d2f126fca4c3ebcab1b9f3014190ca57cf9886" upstream="refs/heads/display-kernel.lnx.11.10.r2-rel"/>
+  <project name="clo/la/platform/vendor/opensource/mm-drivers" path="src/display/vendor/qcom/opensource/mm-drivers" revision="6fffb020d5e333ad0c90a25634fbc295ffa6cc83" upstream="refs/heads/display-kernel.lnx.11.10.r2-rel">
+    <linkfile src="mm_driver_product.mk" dest="vendor/qcom/defs/product-defs/vendor/mm_driver_product.mk"/>
+    <linkfile src="mm_driver_board.mk" dest="vendor/qcom/defs/board-defs/vendor/mm_driver_board.mk"/>
+  </project>
+  <project name="clo/le/platform/vendor/opensource/synx-kernel" path="src/vendor/qcom/opensource/synx-kernel" revision="c118a217b625434d089de29e7840c77c3ebc18e6" upstream="refs/heads/synx-kernel.lnx.2.1.r7-rel"/>
+  <project name="clo/la/platform/vendor/opensource/touch-drivers" path="src/vendor/qcom/opensource/touch-drivers" revision="edcb8739714bb6816bb0ac6624c11ae42dd7b501" upstream="refs/heads/touch-kernel.lnx.11.0.r21-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/args" path="src/vendor/qcom/opensource/args" revision="49ea86cede2e3e739297a8f12eed74309ee1b811" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/audio-hal/st-hal-ar" path="src/vendor/qcom/opensource/audio-hal/st-hal" revision="30d2ec0f3c0208a4f82651b8d1684d18e588ba22" upstream="refs/heads/audio-ahal-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/audio_ftm" path="src/vendor/qcom/opensource/audio_ftm" revision="8dcbd6521c62285b9fb6ad2d8c477a66d753fc53" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/audio_mcs" path="src/vendor/qcom/opensource/audio_mcs" revision="dbc83a6aadf2541d0d7aa2f21b4143992c577af6" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/audioreach-conf" path="src/vendor/qcom/opensource/audioreach-conf" revision="6e07acb0f8a59d3afc45a1111f31333e66c85610" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/bluetooth" path="src/bluetooth/bt_audio" revision="3701829970a24431c0aaf8ccf7882d6a496e2d1a" upstream="refs/heads/bt.lnx.le.4.1.r2-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/bluetooth_ext" path="src/bluetooth/stack/bluetooth_ext" revision="096f626eab203f062f8c49eac546a89ea534ea99" upstream="refs/heads/bt.lnx.le.4.1.r2-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/bt-devicetree" path="src/bluetooth/bt-devicetree" revision="a5a982fd042cd48c24c048e5cc2a5673073e2f35" upstream="refs/heads/bt-kernel.lnx.15.4.r1-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/bt-kernel" path="src/bluetooth/bt-kernel" revision="d6098fa623ae1a835eb1734dcafb17b0e7ac8046" upstream="refs/heads/bt-kernel.lnx.15.4.r1-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/data-devicetree" path="src/data-devicetree" revision="ae10c936417ce647a8d3ecf86e49b08cea712ddc" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/data-ipa-cfg-mgr" path="src/data-ipa-cfg-mgr" revision="0cb24cfbe86eded42fb1a6c705a4c86a8754639e" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/data-kernel" path="src/data-kernel" revision="cefcf232e73a32e7abec4ebef9314d1df8867611" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/dataservices" path="src/data-oss" revision="4689f060e3fc4f3156a6c09e5c01765ab5c2038d" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/display-commonsys-intf" path="src/display/vendor/qcom/opensource/commonsys-intf/display" revision="d3473f12da0f13293d25465429ddbc45d984fd70" upstream="refs/heads/display-sysintf.lnx.15.0.r27-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/display/sdm-composer" path="src/display/vendor/qcom/opensource/display/sdm-composer" revision="81a63fd4e630e4ef1c0c984ed8ce69825c8555a7" upstream="refs/heads/display-le.lnx.5.10.r2-rel"/>
+  <project name="clo/qsdk/platform/vendor/qcom-opensource/drone/OpenHD" path="src/vendor/qcom/opensource/drone/OpenHD" revision="5dd532c40cab36c1d2b2540bdb4c0ff5de95e7fd" upstream="refs/heads/qdrone-tools.lnx.1.0.r2-rel"/>
+  <project name="clo/qsdk/platform/vendor/qcom-opensource/drone/QOpenHD" path="src/vendor/qcom/opensource/drone/QOpenHD" revision="f1cc381d4c5c418ed49312c9725c0457c6448cf7" upstream="refs/heads/qdrone-tools.lnx.1.0.r2-rel"/>
+  <project name="clo/qsdk/platform/vendor/qcom-opensource/drone/wifibroadcast" path="src/vendor/qcom/opensource/drone/wifibroadcast" revision="2daa1fcbc5163d1619cc83407312486628e84886" upstream="refs/heads/qdrone-tools.lnx.1.0.r2-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/gst-plugins-qti-oss" path="src/vendor/qcom/opensource/gst-plugins-qti-oss" revision="5dc0558ecbe6ea24cfcb89bc32d755642d777437" upstream="refs/heads/im-sdk.lnx.1.0.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/iot-core-oss" path="src/vendor/qcom/opensource/iot-core-oss" revision="9f87b2fa078c5581294bddf21e2e200b9beb5821" upstream="refs/heads/iot-core-algs.lnx.1.0.r33-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/lights" path="src/vendor/qcom/opensource/lights" revision="9c4bc112d8073453fc8ae0408980aa8fc6d6dfa0" upstream="refs/heads/core-technologies.lnx.15.1.r15-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/location" path="src/qcom-opensource/location" revision="cf8985acf352cacf070f50034a84953fa448c0cc" upstream="refs/heads/location.lnx.11.0.r7-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/meta-audioreach" path="disregard/poky/meta-qti-audio/recipes-audioreach" revision="8d77864044006df2fca02e34c73968b71477c7d4" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/mmc-utils" path="disregard/vendor/qcom/opensource/mmc-utils" revision="523ee75dfed15d27e0228ddfda708dd06f0d99c7" upstream="refs/heads/core-technologies.lnx.15.1.r15-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/nfc-devicetree" path="src/vendor/qcom/opensource/nfc-devicetree" revision="579cecf068bcd17bbefccd1c5bdf3cd5660b6a26" upstream="refs/heads/nfc-devicetree-le.lnx.15.0.r1-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/qmmf-sdk" path="src/vendor/qcom/opensource/qmmf-sdk" revision="ba26debf892928eed52a45a6110ab4b582caef51" upstream="refs/heads/iot-concam.lnx.2.0.r34-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/sensing-hub" path="src/vendor/qcom/opensource/sensing-hub" revision="5908819d402ddfb8c4a6e2931dd4199510701472" upstream="refs/heads/sensors-vndr.lnx.8.1.r2-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/shortcut-fe" path="src/shortcut-fe" revision="3623f52fa75910d6dafbe53277ec29a926b26114" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/synx-devicetree" path="src/vendor/qcom/opensource/synx-devicetree" revision="4f3f7f551178c5588595c984bf19a07a28141e8e" upstream="refs/heads/synx-devicetree.lnx.2.0.r9-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/system/bt" path="src/bluetooth/stack/system/bt" revision="959e44591334f02d7d61698b80137613089979f0" upstream="refs/heads/bt.lnx.le.4.1.r2-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/tcp-splice" path="src/tcp-splice" revision="a7bcad280a4ab691abfb35b279a179b69680088e" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/time-services" path="disregard/vendor/qcom/opensource/time-services" revision="63b043b2b34d0e7548bb5cc1fed4cc3ee5306f17" upstream="refs/heads/core-technologies.lnx.15.1.r15-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/tools" path="src/vendor/qcom/opensource/tools" revision="9cf4ba09c5487b668ac4f8a0cef3d8a475f34d40" upstream="refs/heads/opensource-tools.lnx.1.0.r355-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/ts_firmware" path="src/vendor/qcom/opensource/ts_firmware" revision="2880e2a020f48835fd225ca47ba3775f3126f204" upstream="refs/heads/touch.lnx.11.0.r15-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/usb" path="disregard/vendor/qcom/opensource/usb" revision="2a7d2df71b2f07885e91a4e8f553c7f3f336a55d" upstream="refs/heads/core-technologies.lnx.15.1.r15-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/vibrator" path="src/vendor/qcom/opensource/vibrator" revision="fc1148cf277fbbc5e764c1b46a2cb51c8a5c33a0" upstream="refs/heads/core-technologies.lnx.15.1.r15-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/wlan/fw-api" path="src/wlan/fw-api" revision="a48bb3b20cfb4bd97898c2d74635a191ba462a21" upstream="refs/heads/wlan-api.lnx.1.0.r301-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/wlan/platform" path="src/wlan/platform" revision="db1dc50895db4727bd55b2d17c156cf23cfab79f" upstream="refs/heads/wlan-platform.lnx.2.0.r14-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/wlan/qca-wifi-host-cmn" path="src/wlan/qca-wifi-host-cmn" revision="34d344d2767e16bc02d6eb42db2af97b63ba0f16" upstream="refs/heads/wlan-cmn.driver.lnx.2.8.r2-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/wlan/qcacld-3.0" path="src/wlan/qcacld-3.0" revision="9c727f85980112fac5ccc0ac483b69e09e70b8c0" upstream="refs/heads/wlan-cld3.driver.lnx.2.8.r2-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/wlan/qcawifi-cmn-dev" path="src/qcawifi/qca-wifi/cmn_dev" revision="d352631ca0a514fb5f8280765558c643b8e93136" upstream="refs/heads/qcawifi-hdr.lnx.5.0.r1-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/wlan/qcawifi-fw-hdr" path="src/qcawifi/qca-wifi/cmn_dev/fw_hdr" revision="e8fc76e873fb66416982c05f49b53c1296d311e9" upstream="refs/heads/qcawifi-hdr.lnx.5.0.r1-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/wlan/utils/sigma-dut" path="src/wlan/utils/sigma-dut" revision="ff3febdeeeb8bbfefa8fecd5ece352782011cc41" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r101-rel"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/wlan/wlan-devicetree" path="src/wlan/wlan-devicetree" revision="646b7afed1080cb00b08a4e04d7a94b9c332d6f7" upstream="refs/heads/wlan-platform.lnx.2.0.r14-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/agm" path="src/vendor/qcom/opensource/agm" revision="73c8eda5de609a3853905aa85471787f4ecb6f4a" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/arpal-lx" path="src/vendor/qcom/opensource/pal" revision="48b2201c010ee19c1a64c01572d5d524a4efacc9" upstream="refs/heads/audio-core-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/audio-devicetree" path="src/vendor/qcom/opensource/audio-devicetree" revision="a4c6937f53e05d3d2a684720b1e2f39161b93f77" upstream="refs/heads/audio-kernel-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/audio-kernel-ar" path="src/vendor/qcom/opensource/audio-kernel" revision="298514ef7ffb9631893e04f6bd60200327c7d7e2" upstream="refs/heads/audio-kernel-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/datarmnet" path="src/datarmnet" revision="27308fc3d25ba3c768b805501faff90785561194" upstream="refs/heads/datasdx-kernel.lnx.2.0.r2-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/datarmnet-ext" path="src/datarmnet-ext" revision="c3208672a60739726defe42c7d7bbf656ff20509" upstream="refs/heads/datasdx-kernel.lnx.2.0.r2-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/dsp-devicetree" path="src/vendor/qcom/opensource/dsp-devicetree" revision="2b3232edb0d356b544a867a400e84392283fdcd5" upstream="refs/heads/dsp-kernel.lnx.2.2.r5-rel"/>
+  <project name="clo/le/platform/vendor/qcom/opensource/dsp-kernel" path="src/vendor/qcom/opensource/dsp-kernel" revision="0261e983300ed471564117c05de329d06276f12e" upstream="refs/heads/dsp-kernel.lnx.2.2.r5-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/graphics-devicetree" path="src/vendor/qcom/opensource/graphics-devicetree" revision="21831660a32a3763d7e8925590999566db15cf85" upstream="refs/heads/gfx-devicetree-oss.lnx.15.0.r3-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/graphics-kernel" path="src/vendor/qcom/opensource/graphics-kernel" revision="a9ab278df834a4bc756824e95262b17d8089a39c" upstream="refs/heads/gfx-kernel.lnx.15.0.r5-rel">
+    <linkfile src="gfx_driver_product.mk" dest="vendor/qcom/defs/product-defs/vendor/gfx_driver_product.mk"/>
+    <linkfile src="gfx_kernel_board.mk" dest="vendor/qcom/defs/board-defs/vendor/gfx_kernel_board.mk"/>
+  </project>
+  <project name="clo/la/platform/vendor/qcom/opensource/securemsm-kernel" path="src/vendor/qcom/opensource/securemsm-kernel" revision="59148865609cd9af4c4828108dc028edbb6d56b2" upstream="refs/heads/sec-kernel.lnx.14.15.r18-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/tinyalsa" path="src/vendor/qcom/opensource/tinyalsa" revision="b5a49249db74c1b8e894c3e137d88e6ae0bb7daf" upstream="refs/heads/audio-tinylibs-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom/opensource/tinycompress" path="src/vendor/qcom/opensource/tinycompress" revision="7689f1b207833bfaebe393cedad1d40fdbaa89a3" upstream="refs/heads/audio-tinylibs-iot.lnx.11.0.r7-rel"/>
+  <project name="clo/la/platform/vendor/qcom/wlan" path="src/device/qcom/wlan" revision="db10f1d81f2c29448d373a71b52f24d38af8ddbc" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r101-rel"/>
+  <project name="clo/la/platform/vendor/st/opensource/driver" path="src/vendor/st/opensource/driver" revision="571b21d45bb9ce2d21676c3650e2798bc97efd6f" upstream="refs/heads/nfc-st-driver-le.lnx.15.0.r1-rel"/>
+  <project name="clo/le/pmipv6" path="src/pmipv6" revision="e1767066b85009c636668f768bf8a2e1a1695ba6" upstream="refs/heads/data.lnx.1.1.3.r8-rel"/>
+  <project name="clo/le/pulseaudio" path="src/external/pulseaudio" revision="f41036fe341cec945dcdec62ac98821f13d0c2a7" upstream="refs/heads/pulseaudio.lnx.3.0.r17-rel"/>
+  <project name="clo/le/qc/components/dsp-services-vndr.lnx/oe-recipes" path="poky/meta-qti-bsp/recipes-multimedia/adsprpc" revision="061227b61843e0133a7275bf710b7c991c8438e2" upstream="refs/heads/dsp-kernel.lnx.2.2.r5-rel"/>
+  <project name="clo/le/qc/components/pulseaudio.lnx/oe-recipes-oss" path="poky/meta-qti-qmmf/recipes/pulseaudio" revision="c120de7ed82826193194bf891aaa384490c92ef9" upstream="refs/heads/pulseaudio.lnx.3.0.r17-rel"/>
+  <project name="clo/le/qcom-opensource/mdm-init" path="src/mdm-init" revision="4ddb10596000a5398671c2562fa5d89d2054342d" upstream="refs/heads/wlan-service-mdm.lnx.2.1.r1-rel"/>
+  <project name="clo/le/sdk-tools" revision="20f54c6034d8362cac59f78e2706352b5ea42e4b" upstream="refs/heads/im-sdk.lnx.1.0.0.r7-rel" path="sdk-tools">
+    <linkfile src="scripts/host/host_env_setup.sh" dest="host_env_setup.sh"/>
+    <linkfile src="scripts/host/docker_env_setup.sh" dest="docker_env_setup.sh"/>
+    <linkfile src="Host.md" dest="Host.md"/>
+    <linkfile src="Docker.md" dest="Docker.md"/>
+  </project>
+  <project name="clo/la/wayland/weston" path="src/display/vendor/qcom/opensource/display/weston" revision="9b9e2f9a05c96a29086b3e0cb65512b2017795da" upstream="refs/heads/display-le.lnx.5.10.r2-rel"/>
+  <project name="clo/qsdk/wifi/iw-patches-oss" path="poky/meta-qti-qcawifi/recipes/iw-w" revision="304dba79aa0d33fa1eb0d8893632cd0e0508806c" upstream="refs/heads/qcawifi-service.lnx.5.0.r1-rel"/>
+  <project name="clo/qsdk/wifi/qca-telemetry-agent-oss" path="src/qcawifi/qca-wifi/telemetry_agent" revision="cc775cdf6da7e420d80d112186b07ae696b09e31" upstream="refs/heads/qcawifi-driver.lnx.5.0.r1-rel"/>
+  <project name="clo/qsdk/wifi/qca-wifi-oss" path="src/qcawifi/qca-wifi/component_dev" revision="b82b782ffc38d9ca0c13af83d29b05d401884be7" upstream="refs/heads/qcawifi-driver.lnx.5.0.r1-rel"/>
+</manifest>
